@@ -117,8 +117,14 @@
     },
     "6Wbto57VKWk": {
       "approach_notified_for": 7,
-      "history": [],
-      "last_milestone": 6,
+      "history": [
+        {
+          "milestone": 7,
+          "reached_at": "2026-12-01T19:22:35Z",
+          "views_at_detection": 7000102
+        }
+      ],
+      "last_milestone": 7,
       "title": "うまぴょい伝説 /Cover ホロライブ"
     },
     "6XmGrb-MYVw": {
