@@ -705,8 +705,14 @@
     },
     "mcQs0iQE0bs": {
       "approach_notified_for": 10,
-      "history": [],
-      "last_milestone": 9,
+      "history": [
+        {
+          "milestone": 10,
+          "reached_at": "2026-12-24T17:05:27Z",
+          "views_at_detection": 10003432
+        }
+      ],
+      "last_milestone": 10,
       "title": "【Original MV】特者生存ワンダラダー!! 【天音かなた/hololive】"
     },
     "mgHhamjgLOc": {
